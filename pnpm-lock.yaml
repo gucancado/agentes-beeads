@@ -11,18 +11,15 @@ importers:
       '@base-ui/react':
         specifier: ^1.5.0
         version: 1.5.0(@date-fns/tz@1.5.0)(@types/react@19.2.15)(date-fns@4.3.0)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
-      '@beeads/charts':
-        specifier: ^0.2.0
-        version: 0.2.0(@beeads/tokens@0.3.0)(@beeads/ui@0.5.0(@date-fns/tz@1.5.0)(@types/react-dom@19.2.3(@types/react@19.2.15))(@types/react@19.2.15)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@beeads/fonts':
-        specifier: ^0.1.0
-        version: 0.1.0(next@16.2.6(@babel/core@7.29.0)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))
+        specifier: ^0.2.0
+        version: 0.2.0(next@16.2.6(@babel/core@7.29.0)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))
       '@beeads/tokens':
-        specifier: ^0.3.0
-        version: 0.3.0
-      '@beeads/ui':
         specifier: ^0.5.0
-        version: 0.5.0(@date-fns/tz@1.5.0)(@types/react-dom@19.2.3(@types/react@19.2.15))(@types/react@19.2.15)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+        version: 0.5.0(tailwindcss@4.3.0)
+      '@beeads/ui':
+        specifier: ^0.7.0
+        version: 0.7.0(@date-fns/tz@1.5.0)(@types/react-dom@19.2.3(@types/react@19.2.15))(@types/react@19.2.15)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.3.0)
       class-variance-authority:
         specifier: ^0.7.1
         version: 0.7.1
@@ -292,24 +289,16 @@ packages:
       '@types/react':
         optional: true
 
-  '@beeads/charts@0.2.0':
-    resolution: {integrity: sha512-9VtRGN23Jbi2ebn2boOnmqD2HCtZ8b9Xx9dN3Xiut8JhhzCXLc10NcFbcIgfc9j01ciyIYPCDiqZ9PrXH4QtKQ==}
-    peerDependencies:
-      '@beeads/tokens': '>=0.2.0 <1.0.0'
-      '@beeads/ui': '>=0.4.0 <1.0.0'
-      react: '>=18'
-      react-dom: '>=18'
-
-  '@beeads/fonts@0.1.0':
-    resolution: {integrity: sha512-RzQ12B5VRdGy5NC+js8Nzj1ZB78cjtUCuydgfsIieh+gAgUTO/Hw8SAnV0op4cIiDRKX8lNce3+N9PSdX4vIVw==}
+  '@beeads/fonts@0.2.0':
+    resolution: {integrity: sha512-qDOH9ZgogYJ9c5x6OiaNItGoAeOuugCd6s41nPUmE7pLk7Qit0uAs0+m+MqGoRZ9SDK/4ikHolkUPYcA2sDeXA==}
     peerDependencies:
       next: '>=14'
 
-  '@beeads/tokens@0.3.0':
-    resolution: {integrity: sha512-JVKjWfDqBqOd8ujalOBerZ3UrqqhDwxPnshJ1WK+We1d1d7hlCUp/Q3gLZKg6t18JcrlDMk5/Hmgq3iptgzuuw==}
+  '@beeads/tokens@0.5.0':
+    resolution: {integrity: sha512-rX2k9H0531x+Tx9LE6eT/o9tMYCzG3rQ+OtSavUiZU3KJsAiNMx/q/69OIsoa5LzVVUSIKTWUgIntAXxprJUXA==}
 
-  '@beeads/ui@0.5.0':
-    resolution: {integrity: sha512-3kFG9KtDy6GZa0oSh4SB/TgRv00eZ/xYGRaHbVwuR7fOAYPNEiO3NZbG5BxVGXxrPirumZd7Az9JCptyTcN+/Q==}
+  '@beeads/ui@0.7.0':
+    resolution: {integrity: sha512-7ajah6zVCBRnbLKEVuBcwhOTS1JY5ED69aoO65DfgX4wPp6ZKlaoKPmH6dzurxnw1bjnBiAw9tt7/34F+SI8hw==}
     peerDependencies:
       react: '>=18'
       react-dom: '>=18'
@@ -2665,6 +2654,11 @@ packages:
   tailwind-merge@3.6.0:
     resolution: {integrity: sha512-uxL7qAVQriqRQPAyK3pj66VqskWqoZ37PW94jwOTwNfq/z9oyu1V+eqrZqtR2+fCiXdYOZe/Modt8GtvqNzu+w==}
 
+  tailwindcss-animate@1.0.7:
+    resolution: {integrity: sha512-bl6mpH3T7I3UFxuvDEXLxy/VuFxBk5bbzplh7tXI68mwMokNYd1t9qPBHlnyTwfa4JGC4zP516I1hYYtQ/vspA==}
+    peerDependencies:
+      tailwindcss: '>=3.0.0 || insiders'
+
   tailwindcss@4.3.0:
     resolution: {integrity: sha512-y6nxMGB1nMW9R6k96e5gdIFzcfL/gTJRNaqGes1YvkLnPVXzWgbqFF2yLC0T8G774n24cx3Pe8XrKoniCOAH+Q==}
 
@@ -3076,26 +3070,20 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.2.15
 
-  '@beeads/charts@0.2.0(@beeads/tokens@0.3.0)(@beeads/ui@0.5.0(@date-fns/tz@1.5.0)(@types/react-dom@19.2.3(@types/react@19.2.15))(@types/react@19.2.15)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
-    dependencies:
-      '@beeads/tokens': 0.3.0
-      '@beeads/ui': 0.5.0(@date-fns/tz@1.5.0)(@types/react-dom@19.2.3(@types/react@19.2.15))(@types/react@19.2.15)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
-      date-fns: 4.3.0
-      lucide-react: 0.469.0(react@19.2.4)
-      react: 19.2.4
-      react-dom: 19.2.4(react@19.2.4)
-      recharts: 2.15.4(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
-
-  '@beeads/fonts@0.1.0(next@16.2.6(@babel/core@7.29.0)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))':
+  '@beeads/fonts@0.2.0(next@16.2.6(@babel/core@7.29.0)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))':
     dependencies:
       next: 16.2.6(@babel/core@7.29.0)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
 
-  '@beeads/tokens@0.3.0': {}
+  '@beeads/tokens@0.5.0(tailwindcss@4.3.0)':
+    dependencies:
+      tailwindcss-animate: 1.0.7(tailwindcss@4.3.0)
+    transitivePeerDependencies:
+      - tailwindcss
 
-  '@beeads/ui@0.5.0(@date-fns/tz@1.5.0)(@types/react-dom@19.2.3(@types/react@19.2.15))(@types/react@19.2.15)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
+  '@beeads/ui@0.7.0(@date-fns/tz@1.5.0)(@types/react-dom@19.2.3(@types/react@19.2.15))(@types/react@19.2.15)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.3.0)':
     dependencies:
       '@base-ui/react': 1.5.0(@date-fns/tz@1.5.0)(@types/react@19.2.15)(date-fns@4.3.0)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
-      '@beeads/tokens': 0.3.0
+      '@beeads/tokens': 0.5.0(tailwindcss@4.3.0)
       '@radix-ui/react-slot': 1.2.4(@types/react@19.2.15)(react@19.2.4)
       class-variance-authority: 0.7.1
       clsx: 2.1.1
@@ -3112,6 +3100,7 @@ snapshots:
       - '@date-fns/tz'
       - '@types/react'
       - '@types/react-dom'
+      - tailwindcss
 
   '@date-fns/tz@1.5.0': {}
 
@@ -5220,6 +5209,10 @@ snapshots:
   tailwind-merge@2.6.1: {}
 
   tailwind-merge@3.6.0: {}
+
+  tailwindcss-animate@1.0.7(tailwindcss@4.3.0):
+    dependencies:
+      tailwindcss: 4.3.0
 
   tailwindcss@4.3.0: {}
 
